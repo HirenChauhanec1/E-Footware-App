@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+    <color name="blue">#3a9aee</color>
+    <color name="light_blue">#89C5FA</color>
+    <color name="red">#9e0404</color>
+    <color name="lightGrey">#ededed</color>
+    <color name="grey">#919191</color>
+    <color name="darkGrey">#616161</color>
+    <color name="transparent">#00FFFFFF</color>
+
+    // splash screen bg
+    <color name="start_color">#ff0a0d15</color>
+    <color name="center_color">#ff334991</color>
+    <color name="end_color">#ff96a4d6</color>
+
+
+
+
+
+
+</resources>

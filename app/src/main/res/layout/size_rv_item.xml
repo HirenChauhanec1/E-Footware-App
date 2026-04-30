@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cv_stroke"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="5dp"
+    app:cardCornerRadius="100dp"
+    android:elevation="10dp"
+    app:cardBackgroundColor="@color/blue">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cv_bg"
+        android:layout_width="37dp"
+        android:layout_height="37dp"
+        android:layout_margin="1dp"
+        app:cardCornerRadius="200dp">
+        <TextView
+            android:text="@string/zero_num"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:id="@+id/tv_size"
+            android:textSize="17sp"
+            android:layout_gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </androidx.cardview.widget.CardView>
+
+</androidx.cardview.widget.CardView>

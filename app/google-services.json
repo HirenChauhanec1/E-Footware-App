@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "135693986353",
+    "firebase_url": "https://shopping-app-bfb45-default-rtdb.firebaseio.com",
+    "project_id": "shopping-app-bfb45",
+    "storage_bucket": "shopping-app-bfb45.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:135693986353:android:374888d18de4907f4d0310",
+        "android_client_info": {
+          "package_name": "com.codewithhiren.e_footwareapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmuF9FmtXUhXyCYZO6-6Xfzrt53bAOaFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:135693986353:android:6d6f7696944151194d0310",
+        "android_client_info": {
+          "package_name": "com.codewithhiren.sastabazar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmuF9FmtXUhXyCYZO6-6Xfzrt53bAOaFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:135693986353:android:893571a08f8cd8744d0310",
+        "android_client_info": {
+          "package_name": "com.codewithhiren.shoppingadminapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmuF9FmtXUhXyCYZO6-6Xfzrt53bAOaFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

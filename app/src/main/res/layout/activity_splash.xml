@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/splash_screen_bg"
+    tools:context=".presentation.activity.SplashActivity">
+
+        <TextView
+            android:id="@+id/tv_make_your_style"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/make_nyour_style_ncome_ntrue_here"
+            style="@style/Splash_text"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/glh_20"/>
+        <ImageView
+            android:id="@+id/iv_shoes"
+            android:src="@drawable/shoes"
+            android:layout_marginTop="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tv_make_your_style"
+            />
+        <ImageView
+            android:id="@+id/iv_go_bg"
+            android:contentDescription="@string/go_white_bg"
+            android:background="@drawable/go_white_bg"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginBottom="30dp"
+            android:layout_marginEnd="30dp"
+            android:layout_width="55dp"
+            android:layout_height="55dp"/>
+        <TextView
+            android:id="@+id/tv_go"
+            app:layout_constraintTop_toTopOf="@id/iv_go_bg"
+            app:layout_constraintBottom_toBottomOf="@id/iv_go_bg"
+            app:layout_constraintStart_toStartOf="@id/iv_go_bg"
+            app:layout_constraintEnd_toEndOf="@id/iv_go_bg"
+            android:text="@string/go"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/glh_20"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.10" />
+</androidx.constraintlayout.widget.ConstraintLayout>

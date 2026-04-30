@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".presentation.fragment.CartFragment">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/your_cart_is_empty"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="10dp">
+
+        <ImageView
+            android:id="@+id/iv_back_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/back_btn"
+            android:src="@drawable/back"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_order_detail"
+            style="@style/dashBoard_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/order_detail"
+            android:textSize="25sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:layout_constraintTop_toBottomOf="@+id/tv_order_detail" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_check_out"
+            style="@style/dashBoard_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/et_gray_bg"
+            android:backgroundTint="@color/blue"
+            android:text="@string/check_out"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintWidth_percent="0.95" />
+
+        <TextView
+            android:id="@+id/tv_total_txt"
+            style="@style/cart_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="50dp"
+            android:text="@string/total"
+            app:layout_constraintBottom_toTopOf="@id/btn_check_out"
+            app:layout_constraintStart_toStartOf="@id/btn_check_out" />
+
+        <View
+            android:id="@+id/line"
+            android:layout_width="0dp"
+            android:layout_height="3dp"
+            android:layout_marginBottom="5dp"
+            android:background="@color/grey"
+            app:layout_constraintBottom_toTopOf="@+id/tv_total_txt"
+            app:layout_constraintEnd_toEndOf="@id/btn_check_out"
+            app:layout_constraintStart_toStartOf="@id/btn_check_out" />
+
+        <TextView
+            android:id="@+id/tv_total_tax_txt"
+            style="@style/cart_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="5dp"
+            android:text="@string/total_tax"
+            app:layout_constraintBottom_toTopOf="@id/line"
+            app:layout_constraintStart_toStartOf="@id/btn_check_out" />
+
+        <TextView
+            android:id="@+id/tv_delivery_fee_txt"
+            style="@style/cart_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="5dp"
+            android:text="@string/delivery_fee"
+            app:layout_constraintBottom_toTopOf="@id/tv_total_tax_txt"
+            app:layout_constraintStart_toStartOf="@id/btn_check_out" />
+
+        <TextView
+            android:id="@+id/tv_sub_total_txt"
+            style="@style/cart_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="5dp"
+            android:text="@string/subtotal"
+            app:layout_constraintBottom_toTopOf="@id/tv_delivery_fee_txt"
+            app:layout_constraintStart_toStartOf="@id/btn_check_out" />
+
+        <TextView
+            android:id="@+id/tv_total"
+            style="@style/cart_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/_0"
+            app:layout_constraintEnd_toEndOf="@id/btn_check_out"
+            app:layout_constraintTop_toTopOf="@+id/tv_total_txt" />
+
+        <TextView
+            android:id="@+id/tv_total_tax"
+            style="@style/cart_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/_0"
+            app:layout_constraintEnd_toEndOf="@id/btn_check_out"
+            app:layout_constraintTop_toTopOf="@+id/tv_total_tax_txt" />
+
+        <TextView
+            android:id="@+id/tv_delivery_fee"
+            style="@style/cart_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/_0"
+            app:layout_constraintEnd_toEndOf="@id/btn_check_out"
+            app:layout_constraintTop_toTopOf="@+id/tv_delivery_fee_txt" />
+
+        <TextView
+            android:id="@+id/tv_sub_total"
+            style="@style/cart_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/_0"
+            app:layout_constraintEnd_toEndOf="@id/btn_check_out"
+            app:layout_constraintTop_toTopOf="@+id/tv_sub_total_txt" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
